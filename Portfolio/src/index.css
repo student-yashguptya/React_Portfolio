@@ -324,6 +324,7 @@ body {
   transform-style: preserve-3d;
   transform: perspective(var(--perspective)) rotateX(var(--rotateX))
     translateY(-50%);
+  will-change: transform;
   animation: skills-rotating 20s linear infinite;
 }
 
@@ -434,6 +435,11 @@ a,
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+
+  #skills .skills-rotator .inner {
+    animation-duration: 20s !important;
+    animation-iteration-count: infinite !important;
   }
 }
 

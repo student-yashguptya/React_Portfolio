@@ -8,10 +8,10 @@ import { SkillsSection } from "../../Components/skillssection";
 import { CertificationsSection } from "../../Components/certificationssection";
 import { ProjectSection } from "../../Components/projectsection";
 import { ContactSection } from "../../Components/contactsection";
-import { CompanySection } from "../../Components/companysection";
+// import { CompanySection } from "../../Components/companysection";
 import { Footer } from "../../Components/footer";
 import { useScrollObserver } from "../../hooks/usescrollobserver";
-import { GlowingTubeAnimation } from "../../Components/glowingtubeanimation";
+// import { GlowingTubeAnimation } from "../../Components/glowingtubeanimation";
 
 export const Home = () => {
   useScrollObserver();
@@ -56,7 +56,7 @@ export const Home = () => {
     <div className="bg-black text-white font-sans overflow-clip">
 
       <div className="sticky-stack-container" style={{ position: "relative" }}>
-        {/* Absolute wrapper starting exactly below the Hero (100vh) */}
+        {/* Absolute wrapper starting exactly below the Hero (100vh) — commented out
         <div style={{
           position: "absolute",
           top: "100vh",
@@ -69,6 +69,7 @@ export const Home = () => {
         }}>
           <GlowingTubeAnimation />
         </div>
+        */}
 
         {/* Hero Section Card - Higher z-index to cover animation */}
         <div
@@ -85,10 +86,11 @@ export const Home = () => {
           <ProfessionalSection />
         </div>
 
-        {/* Card 1.5: Company Section (Founder Role) */}
+        {/* Card 1.5: Company Section (Founder Role) — commented out
         <div className="sticky-card bg-black">
           <CompanySection />
         </div>
+        */}
 
         {/* Card 2: Technical Skills */}
         <div className="sticky-card bg-black">

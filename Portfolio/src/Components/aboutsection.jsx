@@ -34,9 +34,9 @@ const highlights = [
   },
   {
     icon: User,
-    title: "Strategic Leadership",
+    title: "Technical Leadership",
     description:
-      "Co-founding and directing technical teams with a focus on innovation and market-ready growth.",
+      "Collaborating with cross-functional teams with a focus on innovation, quality, and market-ready execution.",
   },
 ];
 
@@ -68,9 +68,9 @@ export const AboutSection = () => {
             data-animate="fade-up"
             className="mx-auto mb-8 sm:mb-10 md:mb-12 max-w-2xl text-center text-sm sm:text-base text-gray-300"
           >
-            Co-Founder @ Katalyx Solutions & Senior Full-Stack Developer 
-            crafting high-performance web and mobile ecosystems with 
-            clean design and intelligent automation.
+            Full-Stack Developer &amp; Android Engineer crafting
+            high-performance web and mobile ecosystems with clean design and
+            intelligent automation.
           </p>
 
           <div className="grid grid-cols-1 items-start gap-6 sm:gap-8 md:gap-10 lg:grid-cols-2">
@@ -80,13 +80,14 @@ export const AboutSection = () => {
               className="liquid-glass rounded-2xl border border-white/20 p-4 sm:p-6 md:p-8 card-lift"
             >
               <h3 className="mb-4 text-xl sm:text-2xl font-medium">
-                Designing and building digital products with a founder&apos;s mindset and a developer&apos;s precision.
+                Designing and building digital products with architectural clarity and a developer&apos;s precision.
               </h3>
               <p className="mb-4 text-sm sm:text-base text-gray-300">
-                As a Co-Founder at <span className="text-white font-medium">Katalyx Solutions</span>, 
-                I bridge the gap between architectural vision and hands-on execution. 
-                I specialize in building responsive, high-performance applications 
-                using modern frameworks and robust system design.
+                As a <span className="text-white font-medium">Full-Stack Developer</span>,
+                I bridge the gap between product vision and hands-on execution.
+                I specialize in building responsive, high-performance web and
+                mobile applications using modern frameworks and robust system
+                design.
               </p>
               <p className="mb-6 sm:mb-8 text-sm sm:text-base text-gray-300">
                 Whether I&apos;m architecting complex backend systems or refining 
@@ -115,7 +116,7 @@ export const AboutSection = () => {
               <div className="mt-8 grid grid-cols-2 gap-4 border-t border-white/10 pt-6">
                 <div>
                   <h4 className="text-3xl font-medium text-white mb-1">
-                    <span data-animate="count-up" data-target="15" data-suffix="+">0</span>
+                    <span data-animate="count-up" data-target="4">0</span>
                   </h4>
                   <p className="text-xs text-gray-400">Projects Completed</p>
                 </div>

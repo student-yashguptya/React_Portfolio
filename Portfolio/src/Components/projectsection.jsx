@@ -50,7 +50,7 @@ const projects = [
       "Lack of real-time stock visibility often led to supply chain disruptions. I built an intelligent inventory tracking app with real-time updates and predictive stock alerts, providing businesses with a 360° view of their operations.",
     image: "/images/inventory_management_generated.png",
     fallbackImage: "/images/inventory_management_generated.png",
-    liveUrl: null,
+    liveUrl: "https://invyapp.in",
     tags: ["React Expo", "Node.js", "MongoDB", "Express"],
     accentClass: "border-white/20",
     rotation: -2,

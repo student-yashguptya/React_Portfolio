@@ -139,7 +139,7 @@ export const HeroSection = () => {
                 className="mb-4 inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-[10px] sm:text-xs font-medium text-emerald-400"
               >
                 <div className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                Co-Founder @ Katalyx Solutions
+                Full-Stack Web &amp; Android Developer
               </motion.div>
 
               <NameHeading
@@ -165,19 +165,10 @@ export const HeroSection = () => {
                 transition={{ delay: 0.85, duration: 0.7, ease: spring }}
                 className="mb-8 max-w-2xl text-[13px] leading-relaxed text-gray-300 sm:text-base md:text-lg"
               >
-                Co-Founder & Lead Engineer at{" "}
-                <a
-                  href="https://katalyxsolutions.com"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="text-white underline decoration-emerald-500/50 underline-offset-4 hover:decoration-emerald-400 transition-all font-medium"
-                >
-                  Katalyx Solutions
-                </a>
-                , building AI-driven digital ecosystems and scalable,
-                high-performance products. Full-Stack Developer crafting modern
-                web and Android apps with clean design, seamless performance,
-                and real-world impact.
+                Full-Stack Developer &amp; Software Engineer crafting AI-driven
+                digital ecosystems, scalable web platforms, and modern Android
+                applications with clean design, seamless performance, and
+                real-world impact.
               </motion.p>
 
               <motion.div className="flex items-center gap-2.5 sm:gap-4">
