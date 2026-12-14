@@ -1,4 +1,4 @@
-import { BadgeCheck } from "lucide-react";
+import { BadgeCheck, ExternalLink } from "lucide-react";
 import { motion } from "framer-motion";
 import {
   staggerContainer, fadeUp, fadeUpSm, headingReveal, dividerReveal,
@@ -10,6 +10,7 @@ const certifications = [
     issuer: "Softpro India",
     date: "2024",
     description: null,
+    fileUrl: "/Documents/JAVA%20Certificate-787.pdf",
   },
   {
     title: "Innovation, Design, and Entrepreneurship (IDE) Bootcamp",
@@ -17,6 +18,7 @@ const certifications = [
     date: "Feb 2025",
     description:
       "Participated in a national-level bootcamp focused on innovation and entrepreneurial development.",
+    fileUrl: null,
   },
 ];
 
@@ -50,31 +52,62 @@ export const CertificationsSection = () => {
           </motion.p>
 
           <div className="grid grid-cols-1 gap-4 sm:gap-5 md:grid-cols-2">
-            {certifications.map((cert, index) => (
-              <motion.article
-                variants={fadeUp}
-                key={`${cert.title}-${index}`}
-                className="liquid-glass rounded-xl border border-white/20 p-4 sm:p-5 card-lift"
-              >
-                <div className="mb-3 flex items-center gap-3">
-                  <div className="icon-box rounded-lg border border-white/20 p-2 flex-shrink-0">
-                    <BadgeCheck className="h-5 w-5" />
+            {certifications.map((cert, index) => {
+              const cardContent = (
+                <>
+                  <div className="mb-3 flex items-center justify-between gap-3">
+                    <div className="flex items-center gap-3">
+                      <div className="icon-box rounded-lg border border-white/20 p-2 flex-shrink-0">
+                        <BadgeCheck className="h-5 w-5" />
+                      </div>
+                      <p className="text-xs sm:text-sm font-medium text-gray-400">
+                        {cert.date}
+                      </p>
+                    </div>
+                    {cert.fileUrl && (
+                      <span className="inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-white/5 px-3 py-1 text-xs font-medium text-gray-200 transition-colors group-hover:bg-white group-hover:text-black">
+                        View Certificate
+                        <ExternalLink className="h-3.5 w-3.5" />
+                      </span>
+                    )}
                   </div>
-                  <p className="text-xs sm:text-sm font-medium text-gray-400">
-                    {cert.date}
-                  </p>
-                </div>
-                <h3 className="mb-1 text-sm sm:text-lg font-medium leading-snug break-words">
-                  {cert.title}
-                </h3>
-                <p className="text-xs sm:text-sm text-gray-400">{cert.issuer}</p>
-                {cert.description && (
-                  <p className="mt-2 text-xs sm:text-sm text-gray-300 leading-relaxed">
-                    {cert.description}
-                  </p>
-                )}
-              </motion.article>
-            ))}
+                  <h3 className="mb-1 text-sm sm:text-lg font-medium leading-snug break-words">
+                    {cert.title}
+                  </h3>
+                  <p className="text-xs sm:text-sm text-gray-400">{cert.issuer}</p>
+                  {cert.description && (
+                    <p className="mt-2 text-xs sm:text-sm text-gray-300 leading-relaxed">
+                      {cert.description}
+                    </p>
+                  )}
+                </>
+              );
+
+              if (cert.fileUrl) {
+                return (
+                  <motion.a
+                    variants={fadeUp}
+                    key={`${cert.title}-${index}`}
+                    href={cert.fileUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="group block liquid-glass rounded-xl border border-white/20 p-4 sm:p-5 card-lift cursor-pointer"
+                  >
+                    {cardContent}
+                  </motion.a>
+                );
+              }
+
+              return (
+                <motion.article
+                  variants={fadeUp}
+                  key={`${cert.title}-${index}`}
+                  className="liquid-glass rounded-xl border border-white/20 p-4 sm:p-5 card-lift"
+                >
+                  {cardContent}
+                </motion.article>
+              );
+            })}
           </div>
         </motion.div>
       </div>

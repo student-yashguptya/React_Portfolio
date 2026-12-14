@@ -1,97 +1,86 @@
-# 🚀 Yash Gupta | Senior Full-Stack Developer & Product Strategist
+# 🚀 Yash Gupta | Full-Stack Web & Mobile Developer
 
-Welcome to my professional portfolio ecosystem. This repository serves as a showcase of high-performance digital products, strategic technical leadership, and modern web engineering.
-
----
-
-## 💎 Design & Engineering Philosophy
-
-This portfolio is built with a **Founder's Mindset** and a **Developer's Precision**. It bridges the gap between complex architectural vision and pixel-perfect execution.
-
-- **Strategic Focus**: Delivering scalable outcomes that drive real-world impact.
-- **Aesthetic Excellence**: High-end liquid-glass UI, immersive 3D motion, and meticulous responsive design.
-- **Performance First**: Optimized for blazing-fast load times and fluid transitions at 60fps+.
+Welcome to my personal developer portfolio repository. This application showcases my full-stack web and mobile projects, internships, technical skills, hackathon achievements, and certifications.
 
 ---
 
-## 🛠️ The Tech Ecosystem
+## 👤 Profile Summary
 
-### 💻 Full-Stack Development
-- **Frontend**: React 18+, Vite, Next.js, HTML5, CSS3, Tailwind CSS.
-- **Backend & Database**: Node.js, Express, MongoDB, PostgreSQL, RESTful APIs.
-- **Mobile**: React Native, Expo, Flutter, Dart, Android Studio.
-
-### 🎭 Animation & Motion Architecture
-- **Three.js**: Custom high-performance 3D "Glowing Tube" ribbon animation (React Three Fiber).
-- **Framer Motion**: Orchestrated staggered reveals, spring physics, and scroll-bound interactions.
-- **Lottie**: Vector-based character motion for interactive loaders.
-
-### ⚙️ Production & SEO
-- **Serverless**: EmailJS for seamless, backend-free communication.
-- **SEO Mastery**: Google Site Verification, Automated Sitemap, and dynamic metadata optimization.
-- **Deployment**: Highly optimized for Vercel edge deployment.
+**B.Tech Computer Science and Engineering** graduate with hands-on experience in full-stack software development, web and mobile application development, REST API integration, database management, and production deployment. Skilled in building scalable, user-centric applications with a strong foundation in software engineering and problem-solving.
 
 ---
 
-## 👤 Strategic Leadership & Expertise
+## 🛠️ Tech Stack (Portfolio App)
 
-As a **Co-Founder @ Katalyx Solutions**, I specialize in leading end-to-end product delivery with agile workflows and technical project leadership.
-
-### Core Highlights:
-- **Web & App Development**: High-performance, responsive websites and Android apps with clean, maintainable code.
-- **Intelligence & Design**: Modern interfaces focused on seamless UX and intelligent automation layers.
-- **Project Management**: Technical leadership from discovery to deployment using Agile/Scrum.
-- **Technical Architecture**: Designing scalable cloud systems and automation layers for enterprise workloads.
-- **Product Strategy**: Translating commercial vision into high-impact digital products.
-- **Strategic Leadership**: Directing technical teams with a focus on innovation and market-ready growth.
+- **Frontend:** React 19, Vite 6, Tailwind CSS v4, React Router DOM
+- **UI & Animations:** Framer Motion, Styled Components, Lucide React, DotLottie (`@lottiefiles/dotlottie-react`)
+- **Communication & SEO:** EmailJS (`@emailjs/browser`), Google Site Verification, `sitemap.xml`
+- **Deployment:** Vercel
 
 ---
 
-## 🚀 Featured Digital Products
+## ✨ Portfolio Features
 
-| Project | Type | Tech Stack | Strategic Impact |
-| :--- | :--- | :--- | :--- |
-| **HealthcareX24** | Enterprise Health Platform | React, AI, Node, WebRTC | Unified patient data and enabled instant virtual consultations, reducing administrative overhead by **40%**. |
-| **Katalyx HR ERP** | Automation System | React, Express, MongoDB | Automated the entire employee lifecycle and payroll processing, ensuring **100% compliance** and precision. |
-| **AbhiRoom** | Property Management | Next.js, Node, PostgreSQL | Developed a smart booking system with dynamic pricing, significantly improving occupancy rates and trust. |
-| **Inventory Intelligence** | Operations App | React Native, Node, MongoDB | Real-time stock visibility with predictive alerts, providing a **360° view** of supply chain operations. |
-
----
-
-## 💻 Technical Mastery
-
-### AI & Automation
-- OpenAI API Integration
-- Intelligent System Architecture
-- Workflow Automation
-
-### Platforms & Tools
-- **Cloud/Deployment**: Vercel, Docker
-- **Version Control**: Git, GitHub
-- **Design/Dev**: Figma, Android Studio, Linux Terminal
-
-### Languages
-- JavaScript (ES6+), Dart, C, CSS, HTML
+1. **Interactive 3D Fan Carousel & Project Detail Modal:** Spring-animated project showcase with touch-swipe support and a dedicated modal card on click displaying full technologies, key contributions, and live links.
+2. **3D Rotating Skills Ring & Categorized Grid:** Continuous 3D CSS skill carousel paired with a structured breakdown across all 8 technical skill categories.
+3. **Liquid-Glass UI & Scroll Reveals:** Semi-transparent glassmorphic cards, sticky stacked section transitions, and smooth Intersection Observer / Framer Motion reveals.
+4. **Interactive Loader & Custom Cursor:** Animated glowing loader ring paired with a Lottie character entrance sequence and a custom pointer cursor on fine-pointer devices.
+5. **Contact Form:** Direct EmailJS messaging alongside email, phone, GitHub, and LinkedIn links.
 
 ---
 
-## 🎓 Academic Foundation
+## 🚀 Featured Projects
 
-- **Bachelor of Technology (CSE)**: Shri Ram Murti Smarak College of Engineering and Technology (Class of 2026).
-- **Core Specializations**: Data Structures, Software Engineering, AI & Machine Learning.
-- **Intermediate**: Madhavrao Scindia Public School, Bareilly (Class of 2022).
-
-📄 **[Download Official Resume](./Portfolio/public/Documents/Yash_Gupta_Resume.pdf)**
+| Project | Type | Technologies | Highlights | Live Link |
+| :--- | :--- | :--- | :--- | :--- |
+| **INVY – Inventory Management System** | Live Project | React.js, React Native, Expo, TypeScript, Node.js, Express.js, MongoDB, Razorpay, REST APIs | Full-stack web & mobile inventory platform with product/variant tracking, low-stock alerts, analytics, automated emails, Razorpay subscriptions, hosting, and SEO. | [invyapp.in](https://invyapp.in) |
+| **AbhiRoom – Room Rental & Booking Platform** | Live Project | React.js, React Native, Expo, Node.js, Express.js, PostgreSQL, REST APIs | Web & mobile platform for discovering and booking rental rooms, hotels, and PG accommodations with property listings, auth, search, and deployment. | [abhiroom.in](https://abhiroom.in) |
+| **HealthcareX24 – Digital Healthcare Platform** | Live Project | React.js, React Native, Expo, Node.js, Express.js, REST APIs, Razorpay | Full-stack healthcare web & mobile platform supporting service bookings, lab tests, pharmacy workflows, health reports, and secure payments. | [healthcarex24.com](https://healthcarex24.com) |
+| **Katalyx HR ERP** | Live Project | React.js, Node.js, Express.js, MongoDB, Redux, REST APIs | Automated HR & ERP platform streamlining employee onboarding, attendance, automated payroll processing, RBAC, and workforce analytics. | [katalyxhrerp.online](https://katalyxhrerp.online) |
+| **AI-Powered Education App** | Mobile & AI App | React Native, Firebase, Artificial Intelligence | AI-integrated mobile app enhancing digital learning with intelligent workflows, task automation, and Firebase backend services. | — |
 
 ---
 
-## ✨ Unique Features
+## 💻 Technical Skills
 
-1. **3D Glowing Tube**: A neon-style 3D ribbon that flows through project cards.
-2. **Fan Carousel**: Interactive 3D project display with spring physics and swipe-to-navigate.
-3. **Glassmorphism UI**: Consistent use of semi-transparent, blurred backgrounds for a premium feel.
-4. **Custom Cursor**: A dynamic, reactive cursor that enhances user engagement.
-5. **Interactive Loader**: A playful Lottie animation sequence that creates a memorable entrance.
+- **Programming Languages:** JavaScript, TypeScript, Java, SQL
+- **Frontend Development:** React.js, React Native, Expo, Tailwind CSS
+- **Backend Development:** Node.js, Express.js, REST APIs
+- **Databases:** MongoDB, PostgreSQL, Firebase
+- **Cloud & Deployment:** Vercel, Netlify, Render
+- **Tools & Platforms:** Git, GitHub, Android Studio, VS Code
+- **Integrations & Services:** Razorpay, Cloudinary, Google Maps API
+- **Additional Skills:** SEO, DNS & Domain Configuration, API Integration, AI Integration
+
+---
+
+## 💼 Professional Experience
+
+- **Software Development Intern** — *Jam Analytics Private Limited* (`On-site` | `May 2025 – Aug 2025`)
+- **Android App Development Intern** — *Corizo* (`Remote` | `Oct 2024 – Nov 2024`)
+- **Android Development Intern** — *Prodigy InfoTech* (`Remote` | `Jun 2024`)
+
+---
+
+## 🎓 Education
+
+- **Bachelor of Technology in Computer Science and Engineering (CSE)** — Shri Ram Murti Smarak College of Engineering and Technology, Bareilly (`June 2026`)
+- **Higher Secondary (12th)** — Madhavrao Scindia Public School, Bareilly (`March 2022`)
+
+---
+
+## 🏆 Achievements & Certifications
+
+### Hackathon Achievements
+- **Smart India Hackathon (SIH) 2023** — *Position: Waiting List Runner-Up*
+- **UCER Prayagraj Hackathon** — *Award: Most Scalable Solution*
+- **SRMS CET Hackathon 1, 2 & 3** — *Awards: Winner*
+
+### Certifications
+- **Core Java – Industry Academia Interaction Program** — *Softpro India* (`2024`)
+- **Innovation, Design, and Entrepreneurship (IDE) Bootcamp** — *Edition 2 - Phase II, AICTE & Ministry of Educations Innovation Cell (MIC)* (`Feb 2025`)
+
+📄 **[Download Resume](./Portfolio/public/Documents/Yash_Gupta_Resume.pdf)**
 
 ---
 
@@ -99,32 +88,52 @@ As a **Co-Founder @ Katalyx Solutions**, I specialize in leading end-to-end prod
 
 ```text
 React_Portfolio/
-├── Portfolio/               # Main Application Source
+├── Portfolio/
+│   ├── public/
+│   │   ├── Documents/       # Resume PDF
+│   │   ├── images/          # Project preview images & SVGs
+│   │   ├── sitemap.xml      # SEO sitemap
+│   │   └── yg.svg           # Site favicon
 │   ├── src/
-│   │   ├── Components/      # Modular UI Sections (About, Projects, Skills, etc.)
-│   │   ├── lib/             # Managed Animation Variants & Logic
-│   │   ├── assets/          # Media, 3D Models & Lottie Files
-│   │   └── hooks/           # Custom React Hooks
-│   ├── public/              # Static Assets (Resume, Sitemap, yg.svg)
-│   ├── index.html           # SEO-optimized Application Shell
-│   └── vite.config.js       # Vite Build Configuration
-└── README.md                # Corporate-grade Project Documentation
+│   │   ├── assets/Pages/    # Home & NotFound route pages
+│   │   ├── Components/      # Modular UI sections (Hero, About, Education, Experience, Skills, Projects, Achievements, Certifications, Contact, Footer, Loader)
+│   │   ├── hooks/           # Custom scroll observer hook
+│   │   ├── lib/             # Framer Motion variants & utilities
+│   │   ├── App.jsx          # Router & loading state orchestration
+│   │   ├── index.css        # Tailwind v4 & custom CSS animations
+│   │   └── main.jsx         # Entry point
+│   ├── index.html           # SEO metadata & document shell
+│   ├── package.json         # Dependencies & scripts
+│   └── vite.config.js       # Vite & Tailwind plugin config
+└── README.md                # Repository documentation
 ```
 
 ---
 
 ## 🔧 Getting Started
 
-1. **Clone & Setup**:
+1. **Clone & Install:**
    ```bash
    git clone https://github.com/student-yashguptya/React_Portfolio.git
-   cd Portfolio
+   cd React_Portfolio/Portfolio
    npm install
    ```
-2. **Launch**:
+
+2. **Run Development Server:**
    ```bash
    npm run dev
    ```
 
+3. **Build & Lint:**
+   ```bash
+   npm run build
+   npm run lint
+   ```
+
 ---
 
+## 📬 Contact
+
+- **Email:** [gyash6328@gmail.com](mailto:gyash6328@gmail.com)
+- **LinkedIn:** [Yash Gupta](https://www.linkedin.com/in/yash-gupta-4178062a8/)
+- **GitHub:** [student-yashguptya](https://github.com/student-yashguptya)
