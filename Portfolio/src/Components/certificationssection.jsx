@@ -6,24 +6,17 @@ import {
 
 const certifications = [
   {
-    title: "Core Java under Industry Academia Interaction Program",
+    title: "Core Java – Industry Academia Interaction Program",
     issuer: "Softpro India",
     date: "2024",
-  },
-  {
-    title: "Project-based Internship with Focus on App Development Practices",
-    issuer: "Corizo & Wipro DICE",
-    date: "Oct 2024 - Nov 2024",
-  },
-  {
-    title: "Data Science Training Program",
-    issuer: "Corizo & Wipro DICE",
-    date: "Dec 2024 - Jan 2025",
+    description: null,
   },
   {
     title: "Innovation, Design, and Entrepreneurship (IDE) Bootcamp",
-    issuer: "AICTE & Ministry of Educations Innovation Cell (MIC)",
+    issuer: "Edition 2 - Phase II, AICTE & Ministry of Educations Innovation Cell (MIC)",
     date: "Feb 2025",
+    description:
+      "Participated in a national-level bootcamp focused on innovation and entrepreneurial development.",
   },
 ];
 
@@ -75,6 +68,11 @@ export const CertificationsSection = () => {
                   {cert.title}
                 </h3>
                 <p className="text-xs sm:text-sm text-gray-400">{cert.issuer}</p>
+                {cert.description && (
+                  <p className="mt-2 text-xs sm:text-sm text-gray-300 leading-relaxed">
+                    {cert.description}
+                  </p>
+                )}
               </motion.article>
             ))}
           </div>

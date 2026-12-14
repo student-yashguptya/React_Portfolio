@@ -1,28 +1,22 @@
 import { GraduationCap } from "lucide-react";
 import { motion } from "framer-motion";
 import {
-  staggerContainer, fadeUp, fadeUpSm, headingReveal, dividerReveal, staggerFast,
+  staggerContainer, fadeUp, fadeUpSm, headingReveal, dividerReveal,
 } from "../lib/animations";
 
 const educationItems = [
   {
-    institute: "Madhavrao Scindia Public School, Bareilly",
-    degree: "Intermediate",
-    date: "March 2022",
-  },
-  {
     institute:
-      "Shri Ram Murti Smarak College of Engineering and Technology",
+      "Shri Ram Murti Smarak College of Engineering and Technology, Bareilly",
     degree:
       "Bachelor of Technology in Computer Science and Engineering (CSE)",
     date: "June 2026",
   },
-];
-
-const subjects = [
-  "Data Structure",
-  "Software Engineering",
-  "AI & ML",
+  {
+    institute: "Madhavrao Scindia Public School, Bareilly",
+    degree: "Higher Secondary (12th)",
+    date: "March 2022",
+  },
 ];
 
 export const EducationSection = () => {
@@ -80,32 +74,6 @@ export const EducationSection = () => {
               </motion.article>
             ))}
           </div>
-
-          <motion.div
-            variants={fadeUp}
-            className="mt-8 sm:mt-10 md:mt-12 liquid-glass rounded-2xl border border-white/20 p-4 sm:p-5 md:p-7"
-          >
-            <h3 className="mb-4 text-lg font-medium">Subjects of Interest</h3>
-            <motion.div
-              variants={staggerFast}
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true }}
-              className="flex flex-wrap gap-2 sm:gap-3"
-            >
-              {subjects.map((subject) => (
-                <motion.span
-                  key={subject}
-                  variants={fadeUpSm}
-                  whileHover={{ scale: 1.07, backgroundColor: "rgba(255,255,255,1)", color: "#000" }}
-                  transition={{ duration: 0.2 }}
-                  className="rounded-full border border-white/20 bg-white/5 px-4 py-1.5 text-sm cursor-default transition-colors duration-300 hover:bg-white hover:text-black"
-                >
-                  {subject}
-                </motion.span>
-              ))}
-            </motion.div>
-          </motion.div>
         </motion.div>
       </div>
     </section>

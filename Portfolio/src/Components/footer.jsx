@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Github, Linkedin, Mail, Instagram } from "lucide-react";
+import { Github, Linkedin, Mail } from "lucide-react";
 import { staggerContainer, fadeUpSm } from "../lib/animations";
 
 export const Footer = () => {
@@ -8,7 +8,6 @@ export const Footer = () => {
   const socialLinks = [
     { icon: Github, href: "https://github.com/student-yashguptya", label: "GitHub" },
     { icon: Linkedin, href: "https://www.linkedin.com/in/yash-gupta-4178062a8/", label: "LinkedIn" },
-    { icon: Instagram, href: "https://www.instagram.com/yash.gupta6/?next=%2F&hl=en", label: "Instagram" },
   ];
 
   return (

@@ -165,10 +165,10 @@ export const HeroSection = () => {
                 transition={{ delay: 0.85, duration: 0.7, ease: spring }}
                 className="mb-8 max-w-2xl text-[13px] leading-relaxed text-gray-300 sm:text-base md:text-lg"
               >
-                Full-Stack Developer &amp; Software Engineer crafting AI-driven
-                digital ecosystems, scalable web platforms, and modern Android
-                applications with clean design, seamless performance, and
-                real-world impact.
+                B.Tech Computer Science &amp; Engineering graduate with hands-on
+                experience in full-stack software development, web and mobile
+                applications, REST API integration, database management, and
+                production deployment.
               </motion.p>
 
               <motion.div className="flex items-center gap-2.5 sm:gap-4">

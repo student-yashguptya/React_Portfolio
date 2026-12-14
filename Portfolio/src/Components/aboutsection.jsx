@@ -4,39 +4,39 @@ import { motion } from "framer-motion";
 const highlights = [
   {
     icon: Code,
-    title: "Web & App Development",
+    title: "Web & Mobile Development",
     description:
-      "Developing high-performance, responsive websites and Android applications with clean code.",
+      "Building responsive web and mobile applications using React.js, React Native, Expo, and Tailwind CSS.",
   },
   {
-    icon: Sparkles, // Using Sparkles for UI/UX
-    title: "Intelligence & Design",
+    icon: Layers,
+    title: "Backend & REST APIs",
     description:
-      "Crafting intuitive, modern interfaces with a focus on seamless user experience across devices.",
+      "Developing scalable backend services and REST APIs with Node.js, Express.js, and secure authentication.",
   },
   {
     icon: Briefcase,
-    title: "Project Management",
+    title: "Database Management",
     description:
-      "Leading end-to-end delivery with agile workflows and technical project leadership.",
+      "Designing reliable data architectures across MongoDB, PostgreSQL, and Firebase.",
   },
   {
-    icon: Layers, // Using Layers for Architecture
-    title: "Technical Architecture",
+    icon: Target,
+    title: "Cloud & Deployment",
     description:
-      "Designing scalable cloud systems and intelligent automation layers for enterprise workloads.",
+      "Managing end-to-end production hosting, SEO, and DNS & domain configuration on Vercel, Netlify, and Render.",
   },
   {
-    icon: Target, // Using Target for Strategy
-    title: "Product Strategy",
+    icon: Sparkles,
+    title: "Integrations & AI",
     description:
-      "Translating commercial vision into high-impact digital products and scalable solutions.",
+      "Integrating Razorpay payments, Cloudinary, Google Maps API, and AI-driven workflows.",
   },
   {
     icon: User,
-    title: "Technical Leadership",
+    title: "Software Engineering",
     description:
-      "Collaborating with cross-functional teams with a focus on innovation, quality, and market-ready execution.",
+      "Delivering scalable, user-centric products with a strong foundation in software engineering and problem-solving.",
   },
 ];
 
@@ -68,9 +68,8 @@ export const AboutSection = () => {
             data-animate="fade-up"
             className="mx-auto mb-8 sm:mb-10 md:mb-12 max-w-2xl text-center text-sm sm:text-base text-gray-300"
           >
-            Full-Stack Developer &amp; Android Engineer crafting
-            high-performance web and mobile ecosystems with clean design and
-            intelligent automation.
+            B.Tech Computer Science and Engineering graduate building scalable,
+            user-centric web and mobile applications.
           </p>
 
           <div className="grid grid-cols-1 items-start gap-6 sm:gap-8 md:gap-10 lg:grid-cols-2">
@@ -80,19 +79,17 @@ export const AboutSection = () => {
               className="liquid-glass rounded-2xl border border-white/20 p-4 sm:p-6 md:p-8 card-lift"
             >
               <h3 className="mb-4 text-xl sm:text-2xl font-medium">
-                Designing and building digital products with architectural clarity and a developer&apos;s precision.
+                Building scalable, user-centric web and mobile applications from development to deployment.
               </h3>
               <p className="mb-4 text-sm sm:text-base text-gray-300">
-                As a <span className="text-white font-medium">Full-Stack Developer</span>,
-                I bridge the gap between product vision and hands-on execution.
-                I specialize in building responsive, high-performance web and
-                mobile applications using modern frameworks and robust system
-                design.
+                <span className="text-white font-medium">B.Tech Computer Science and Engineering</span>{" "}
+                graduate with hands-on experience in full-stack software development,
+                web and mobile application development, REST API integration,
+                database management, and application deployment.
               </p>
               <p className="mb-6 sm:mb-8 text-sm sm:text-base text-gray-300">
-                Whether I&apos;m architecting complex backend systems or refining 
-                UI/UX interactions, I focus on delivering scalable outcomes that 
-                drive real-world impact.
+                Skilled in building scalable, user-centric applications with a
+                strong foundation in software engineering and problem-solving.
               </p>
 
               <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4">
@@ -116,15 +113,15 @@ export const AboutSection = () => {
               <div className="mt-8 grid grid-cols-2 gap-4 border-t border-white/10 pt-6">
                 <div>
                   <h4 className="text-3xl font-medium text-white mb-1">
-                    <span data-animate="count-up" data-target="4">0</span>
+                    <span data-animate="count-up" data-target="5">0</span>
                   </h4>
                   <p className="text-xs text-gray-400">Projects Completed</p>
                 </div>
                 <div>
                   <h4 className="text-3xl font-medium text-white mb-1">
-                    <span data-animate="count-up" data-target="99" data-suffix="%">0</span>
+                    <span data-animate="count-up" data-target="3">0</span>
                   </h4>
-                  <p className="text-xs text-gray-400">Client Satisfaction</p>
+                  <p className="text-xs text-gray-400">Internships Completed</p>
                 </div>
               </div>
             </div>

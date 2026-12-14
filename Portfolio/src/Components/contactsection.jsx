@@ -3,7 +3,7 @@ import styled from "styled-components";
 import emailjs from "@emailjs/browser";
 import { motion } from "framer-motion";
 import {
-  Instagram, Linkedin, Mail, MapPin, Phone, Send, Github,
+  Linkedin, Mail, MapPin, Phone, Send, Github,
 } from "lucide-react";
 import {
   staggerContainer, fadeUpSm, headingReveal, dividerReveal,
@@ -41,11 +41,6 @@ const socials = [
     icon: Github,
     href: "https://github.com/student-yashguptya",
     label: "GitHub",
-  },
-  {
-    icon: Instagram,
-    href: "https://www.instagram.com/yash.gupta6/?next=%2F&hl=en",
-    label: "Instagram",
   },
 ];
 

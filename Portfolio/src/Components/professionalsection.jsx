@@ -6,16 +6,22 @@ import {
 
 const professionalItems = [
   {
+    role: "Software Development Intern",
+    company: "Jam Analytics Private Limited",
+    format: "On-site",
+    duration: "May 2025 - Aug 2025",
+  },
+  {
     role: "Android App Development Intern",
     company: "Corizo",
     format: "Remote",
     duration: "Oct 2024 - Nov 2024",
   },
   {
-    role: "Software Development Intern",
-    company: "Jam Analytics Private Limited",
-    format: "On-site Internship",
-    duration: "1 July 2025 - 14 Aug 2025",
+    role: "Android Development Intern",
+    company: "Prodigy InfoTech",
+    format: "Remote",
+    duration: "Jun 2024",
   },
 ];
 
@@ -48,7 +54,7 @@ export const ProfessionalSection = () => {
             Internship experiences where I delivered practical product work.
           </motion.p>
 
-          <div className="grid grid-cols-1 gap-5 sm:gap-6 lg:grid-cols-2">
+          <div className="grid grid-cols-1 gap-5 sm:gap-6 md:grid-cols-2 lg:grid-cols-3">
             {professionalItems.map((item) => (
               <motion.article
                 variants={fadeUp}

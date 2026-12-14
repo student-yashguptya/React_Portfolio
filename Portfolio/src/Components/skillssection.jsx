@@ -1,7 +1,7 @@
 import {
-  Atom, Braces, Code2, Database, FileCode2, Figma,
-  GitBranch, Github, Globe, Layers, MonitorSmartphone,
-  Server, Smartphone, Terminal, Coffee, Box,
+  Atom, Braces, Code2, CreditCard, Database, FileCode2,
+  GitBranch, Github, Globe, Layers, Server, Smartphone,
+  Sparkles, Terminal, Cloud,
 } from "lucide-react";
 import { motion } from "framer-motion";
 import {
@@ -9,106 +9,105 @@ import {
 } from "../lib/animations";
 
 const skills = [
-  // AI & Automation
-  { name: "OpenAI API", category: "ai" },
-  { name: "Automation", category: "ai" },
-  { name: "Intelligent Systems", category: "ai" },
+  // Programming Languages
+  { name: "JavaScript", category: "language" },
+  { name: "TypeScript", category: "language" },
+  { name: "Java", category: "language" },
+  { name: "SQL", category: "language" },
 
   // Frontend
   { name: "React.js", category: "frontend" },
   { name: "React Native", category: "frontend" },
-  { name: "Flutter", category: "frontend" },
-  { name: "JavaScript", category: "frontend" },
-  { name: "HTML/CSS", category: "frontend" },
+  { name: "Expo", category: "frontend" },
+  { name: "Tailwind CSS", category: "frontend" },
 
-  // Backend & Databases
+  // Backend
   { name: "Node.js", category: "backend" },
-  { name: "Express", category: "backend" },
+  { name: "Express.js", category: "backend" },
+  { name: "REST APIs", category: "backend" },
+
+  // Databases
   { name: "MongoDB", category: "database" },
   { name: "PostgreSQL", category: "database" },
+  { name: "Firebase", category: "database" },
 
-  // Tools & Languages
-  { name: "Git", category: "tools" },
-  { name: "GitHub", category: "tools" },
-  { name: "Docker", category: "tools" },
-  { name: "Android Studio", category: "tools" },
-  { name: "Dart", category: "language" },
-  { name: "C", category: "language" },
-];
-
-/* OLD SKILLS:
-const skills = [
-  { name: "HTML/CSS", category: "frontend" },
-  { name: "JavaScript", category: "frontend" },
-  { name: "React.js", category: "frontend" },
-  { name: "React Native", category: "frontend" },
-  { name: "Flutter", category: "frontend" },
-  { name: "Node.js", category: "backend" },
-  { name: "MongoDB", category: "database" },
+  // Cloud, Tools & Integrations
+  { name: "Vercel", category: "cloud" },
   { name: "Git", category: "tools" },
   { name: "GitHub", category: "tools" },
   { name: "Android Studio", category: "tools" },
-  { name: "Blender", category: "tools" },
-  { name: "Dart", category: "language" },
-  { name: "C", category: "language" },
+  { name: "Razorpay", category: "integrations" },
+  { name: "AI Integration", category: "ai" },
 ];
-*/
 
 const categoryColors = {
-  ai: "255, 100, 150", // Vibrant pink/magenta for AI
+  ai: "255, 100, 150",
   frontend: "142, 249, 252",
   backend: "142, 252, 204",
   database: "142, 202, 252",
   tools: "204, 142, 252",
   language: "252, 208, 142",
+  cloud: "167, 139, 250",
+  integrations: "52, 211, 153",
 };
 
 const skillIcons = {
-  "OpenAI API": Atom,
-  Automation: Server,
-  "Intelligent Systems": Layers,
-  "HTML/CSS": Globe,
   JavaScript: FileCode2,
+  TypeScript: Braces,
+  Java: Terminal,
+  SQL: Database,
   "React.js": Atom,
   "React Native": Smartphone,
-  Flutter: Layers,
+  Expo: Layers,
+  "Tailwind CSS": Globe,
   "Node.js": Server,
-  Express: Terminal,
+  "Express.js": Terminal,
+  "REST APIs": Globe,
   MongoDB: Database,
   PostgreSQL: Database,
+  Firebase: Database,
+  Vercel: Cloud,
   Git: GitBranch,
   GitHub: Github,
-  Docker: Box,
   "Android Studio": Smartphone,
-  Blender: Box,
-  Dart: Braces,
-  C: Terminal,
-};
-/* OLD CONFIG:
-const categoryColors = {
-  frontend: "142, 249, 252",
-  backend: "142, 252, 204",
-  database: "142, 202, 252",
-  tools: "204, 142, 252",
-  language: "252, 208, 142",
+  Razorpay: CreditCard,
+  "AI Integration": Sparkles,
 };
 
-const skillIcons = {
-  "HTML/CSS": Globe,
-  JavaScript: FileCode2,
-  "React.js": Atom,
-  "React Native": Smartphone,
-  Flutter: Layers,
-  "Node.js": Server,
-  MongoDB: Database,
-  Git: GitBranch,
-  GitHub: Github,
-  "Android Studio": Smartphone,
-  Blender: Box,
-  Dart: Braces,
-  C: Terminal,
-};
-*/
+const skillCategories = [
+  {
+    category: "Programming Languages",
+    items: ["JavaScript", "TypeScript", "Java", "SQL"],
+  },
+  {
+    category: "Frontend Development",
+    items: ["React.js", "React Native", "Expo", "Tailwind CSS"],
+  },
+  {
+    category: "Backend Development",
+    items: ["Node.js", "Express.js", "REST APIs"],
+  },
+  {
+    category: "Databases",
+    items: ["MongoDB", "PostgreSQL", "Firebase"],
+  },
+  {
+    category: "Cloud & Deployment",
+    items: ["Vercel", "Netlify", "Render"],
+  },
+  {
+    category: "Tools & Platforms",
+    items: ["Git", "GitHub", "Android Studio", "VS Code"],
+  },
+  {
+    category: "Integrations & Services",
+    items: ["Razorpay", "Cloudinary", "Google Maps API"],
+  },
+  {
+    category: "Additional Skills",
+    items: ["SEO", "DNS & Domain Configuration", "API Integration", "AI Integration"],
+  },
+];
 
 const fallbackColor = "142, 202, 252";
 const FallbackIcon = Code2;
@@ -142,8 +141,7 @@ export const SkillsSection = () => {
             variants={fadeUpSm}
             className="mx-auto mb-8 sm:mb-10 md:mb-12 max-w-2xl text-center text-sm sm:text-base text-gray-300"
           >
-            Proficient across frontend, backend, databases, tools, and multiple
-            programming languages.
+            Languages, frameworks, databases, cloud deployment, and integrations.
           </motion.p>
 
           <motion.div variants={scaleIn} className="skills-rotator">
@@ -168,6 +166,29 @@ export const SkillsSection = () => {
               </div>
             </div>
           </motion.div>
+
+          <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {skillCategories.map((group) => (
+              <div
+                key={group.category}
+                className="liquid-glass rounded-xl border border-white/15 p-4 card-lift"
+              >
+                <h3 className="mb-2.5 text-xs font-semibold uppercase tracking-wider text-gray-400">
+                  {group.category}
+                </h3>
+                <div className="flex flex-wrap gap-1.5">
+                  {group.items.map((item) => (
+                    <span
+                      key={item}
+                      className="rounded-md border border-white/15 bg-white/5 px-2.5 py-1 text-xs text-gray-200"
+                    >
+                      {item}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
         </motion.div>
       </div>
     </section>
